@@ -14,8 +14,8 @@
         },
         lang: {
             statsEmbed: {
-                "title": "%custom_emoji_1% Voice Channel Stats — %period%",
-                "channelLine": "**%channel%** — %duration%",
+                "title": "%custom_emoji_1% Voice Channel Stats - %period%",
+                "channelLine": "**%channel%** - %duration%",
                 "emptyLine": "No voice channels tracked yet."
             },
             commandReplies: {
