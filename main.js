@@ -19,7 +19,7 @@ module.exports = class voicestats extends plugin {
 	 * @param {heartType} heart - The heart of the bot.
 	 */
 	constructor(heart) {
-		super(heart, { name: 'voicestats', author: 'Zero Development', version: '1.0.0.0', requiredAthenaVersion: '2.6.0', priority: 0, dependencies: ['core'], softDependencies: [], nodeDependencies: [], channels: [{ name: 'stats_channel', description: 'Where the recurring voice stats embed is posted/updated' }], dashboard: { cannotDisable: false } });
+		super(heart, { name: 'voicestats', author: 'Zero Development', version: '1.0.0.1', requiredAthenaVersion: '2.6.0', priority: 0, dependencies: ['core'], softDependencies: [], nodeDependencies: [], channels: [{ name: 'stats_channel', description: 'Where the recurring voice stats embed is posted/updated' }], dashboard: { cannotDisable: false } });
 	}
 
 	async preLoad() {
